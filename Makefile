@@ -4,7 +4,7 @@ PREFIX ?= /usr/local
 CC ?= cc
 CFLAGS ?= -std=c11 -Wall -Wextra -Wpedantic -Iinclude
 AR ?= ar
-ARFLAGS ?= rcs
+ARFLAGS := rcs
 RM ?= rm -f
 
 SRCDIR := src

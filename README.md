@@ -18,10 +18,12 @@ Run:
 make test
 ```
 
-## Installing
+## Cleaning
+
+Remove build artifacts:
 
 ```sh
-make install PREFIX=/your/install/path
+make clean
 ```
 
 ## Usage

@@ -1,0 +1,7 @@
+# Build artifacts
+build/
+*.a
+*.o
+
+# Test binary
+test/test_vec

@@ -3,22 +3,22 @@
 #include <math.h>
 
 vec vec_add(vec a, vec b) {
-    return (vec){a.x + b.x, a.y + b.y};
+    return vec_new(a.x + b.x, a.y + b.y);
 }
 
 vec vec_sub(vec a, vec b) {
-    return (vec){a.x - b.x, a.y - b.y};
+    return vec_new(a.x - b.x, a.y - b.y);
 }
 
 vec vec_mul(vec v, float scalar) {
-    return (vec){v.x * scalar, v.y * scalar};
+    return vec_new(v.x * scalar, v.y * scalar);
 }
 
 vec vec_div(vec v, float scalar) {
     if (scalar == 0.0f) {
-        return (vec){NAN, NAN};
+        return vec_new(NAN, NAN);
     }
-    return (vec){v.x / scalar, v.y / scalar};
+    return vec_new(v.x / scalar, v.y / scalar);
 }
 
 float vec_dot(vec a, vec b) {
@@ -61,7 +61,7 @@ float vec_angle_between(vec a, vec b) {
 vec vec_rotated(vec v, float radians) {
     float c = cosf(radians);
     float s = sinf(radians);
-    return (vec){v.x * c - v.y * s, v.x * s + v.y * c};
+    return vec_new(v.x * c - v.y * s, v.x * s + v.y * c);
 }
 
 bool vec_equal(vec a, vec b) {
